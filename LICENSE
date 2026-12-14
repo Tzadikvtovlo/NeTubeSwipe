@@ -1,55 +1,61 @@
-PROPRIETARY TEMPORARY PERSONAL-USE-ONLY LICENSE
+PROPRIETARY ALL RIGHTS RESERVED LICENSE — NO LICENSE GRANTED
 Copyright (c) 2026 Tzadikvtovlo (NeTubeSwipe). All Rights Reserved.
 
-1. PROHIBITION OF COPYING, CLONING, MODIFICATION, AND REDISTRIBUTION
-All rights, title, and interest in and to this software, source code, documentation,
-design, and assets remain the exclusive property of the copyright owner.
-No permission or license is granted to:
-- Copy, clone, duplicate, fork for redistribution, mirror, scrape, or reproduce
-  the source code or any part thereof;
-- Modify, edit, adapt, translate, reverse-engineer, decompile, or create derivative
-  works from this repository or use it for AI/ML training;
-- Redistribute, republish, sublicense, sell, rent, share, or publicly deploy/host
-  your own copy in original or modified form.
+1. NO LICENSE OR PERMISSION GRANTED
+All rights, title, and interest in and to this repository, including its source code,
+compiled binaries, documentation, design, media, and all associated files ("Work"),
+are owned exclusively by the copyright owner (Tzadikvtovlo).
 
-2. TEMPORARY AND REVOCABLE PERSONAL USE ONLY ("AS-IS")
-Subject strictly to these terms, end users are granted only a limited, non-exclusive,
-non-transferable, non-commercial, TEMPORARY, and REVOCABLE permission to use the
-software solely for private, personal use, strictly in its current existing form
-("AS-IS" based on the current codebase), with no right to modify or adapt it.
-No commercial, organizational, or public redistribution use is permitted without
-explicit prior written authorization from the copyright owner.
+NO license, right, or permission of any kind — express or implied — is granted to any
+person or entity. Without explicit prior written authorization signed by the copyright
+owner, you are STRICTLY PROHIBITED from:
+- Using, running, executing, installing, or deploying the Work (including for private
+  or personal use);
+- Copying, cloning, downloading, mirroring, scraping, or reproducing the Work in whole
+  or in part;
+- Modifying, editing, adapting, translating, reverse-engineering, decompiling,
+  disassembling, or creating derivative works based on the Work;
+- Redistributing, republishing, sharing, sublicensing, selling, renting, lending, or
+  hosting the Work on any platform or repository;
+- Using the Work or any portion thereof for data mining, text mining, or training,
+  fine-tuning, or evaluating any AI or machine learning model.
 
-3. RIGHT TO REVOKE OR CHANGE AT ANY TIME
-This temporary personal-use permission is NOT permanent, confers no vested rights,
-and remains valid ONLY for as long as the copyright owner does not change or revoke
-this license. The copyright owner reserves the sole and absolute right to change,
-restrict, or REVOKE this license and permission at any time, for any reason or no
-reason, without prior notice. Upon any change, restriction, or revocation by the
-copyright owner, all use of the software must cease immediately.
+2. REVOCATION OF ANY PRIOR LICENSE
+This license supersedes and revokes any prior license, temporary permission, or
+personal-use notice that may have previously applied to this repository. No prior
+permission survives, and no vested rights are granted.
 
-4. DISCLAIMER OF WARRANTY
-THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
-IN NO EVENT SHALL THE COPYRIGHT OWNER BE LIABLE FOR ANY CLAIM OR DAMAGES ARISING FROM
-THE USE OF THIS SOFTWARE.
+3. DISCLAIMER
+THIS WORK IS PROVIDED WITH NO WARRANTY OR SUPPORT OF ANY KIND. IN NO EVENT SHALL THE
+COPYRIGHT OWNER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING OUT OF
+OR IN CONNECTION WITH THIS WORK.
 
 ================================================================================
-רישיון שימוש אישי זמני בלבד (כל הזכויות שמורות)
+
+רישיון קנייני סגור — כל הזכויות שמורות (ללא מתן רשות שימוש כלל)
 זכויות יוצרים (c) 2026 Tzadikvtovlo (NeTubeSwipe). כל הזכויות שמורות.
 
-1. איסור מוחלט על שכפול, העתקה, שינוי והפצה:
-כל הזכויות בקוד המקור, בעיצוב, במסמכים ובקבצי הפרויקט שייכות במלואן לבעל הזכויות בלבד.
-אין רשות לשכפל, להעתיק, לשבט (Clone), לצלם, לערוך, לשנות, לתרגם, לבצע הנדסה לאחור,
-ליצור יצירות נגזרות, להשתמש לאימון מודלים, להפיץ, לפרסם מחדש, להעניק רישיון משנה,
-למכור, להשכיר או להעלות עותק עצמאי של קוד זה (כולו או חלקו) בכל פלטפורמה שהיא.
+1. אי-מתן רישיון או רשות שימוש מכל סוג שהוא
+כל הזכויות, הבעלות והקניין הרוחני במאגר זה, לרבות קוד המקור, קבצי ההרצה,
+התיעוד, העיצוב וכל יתר הקבצים ("היצירה"), שייכים באופן בלעדי לבעל הזכויות
+(Tzadikvtovlo).
 
-2. שימוש אישי זמני בלבד לפי הקוד הקיים כעת ("As-Is"):
-ניתנת בזאת הרשאה מוגבלת, אישית, פרטית, לא-מסחרית וזמנית בלבד לשימוש אישי בתוכנה/בקוד,
-אך ורק כפי שהקוד קיים כעת במצבו הנוכחי ("As-Is"), ללא כל זכות לשנותו, להתאימו או לבנות עליו.
-כל שימוש מסחרי, ארגוני או הפצה לציבור אסורים בהחלט ללא אישור מפורש מראש ובכתב מבעל הזכויות.
+לא ניתנים בזאת כל רישיון, זכות או רשות שימוש מכל סוג שהוא — לא במפורש ולא
+במשתמע. ללא אישור מפורש מראש ובכתב החתום על ידי בעל הזכויות, חל איסור מוחלט על:
+- שימוש, הרצה, הפעלה, התקנה או הטמעה של היצירה (לרבות לצורך אישי או פרטי);
+- העתקה, שכפול, שיבוט (Clone), הורדה, יצירת מראה (Mirror) או גירוד (Scraping)
+  של היצירה, כולה או חלקה;
+- שינוי, עריכה, התאמה, תרגום, הנדסה לאחור, פירוק (Decompile) או יצירת יצירות
+  נגזרות מהיצירה;
+- הפצה, פרסום מחדש, שיתוף, מתן רישיון משנה, מכירה, השכרה או אירוח של היצירה
+  בכל פלטפורמה או מאגר;
+- שימוש ביצירה או בחלק ממנה לכריית מידע או לאימון, כוונון או הערכה של מודלי
+  בינה מלאכותית ולמידת מכונה (AI/ML).
 
-3. זכות לשינוי וביטול בכל עת:
-אישור שימוש אישי זה הינו זמני בלבד, אינו מקנה כל זכות קבועה, ותקף רק כל עוד בעל הזכויות
-לא שינה או ביטל רישיון זה. בעל הזכויות שומר לעצמו את הזכות הבלעדית והמלאה לשנות רישיון זה,
-להגבילו או לאסור ולהפסיק לחלוטין את השימוש בפרויקט בכל עת, מכל סיבה שהיא וללא צורך בהודעה
-מוקדמת. מרגע שיאסר או ישונה הרישיון — יש לחדול מיד מכל שימוש.
+2. ביטול כל הרשאה קודמת
+רישיון זה מבטל ומחליף כל רישיון קודם, הרשאה זמנית או הודעת שימוש אישי שפורסמו
+בעבר במאגר זה. אין תוקף לכל הרשאה קודמת ואין בהם כדי להקנות זכות כלשהי.
+
+3. העדר אחריות
+היצירה אינה מלווה באחריות או בתמיכה מכל סוג שהוא, ובעל הזכויות לא יישא בכל
+אחריות לנזק ישיר או עקיף מכל סוג שהוא.
